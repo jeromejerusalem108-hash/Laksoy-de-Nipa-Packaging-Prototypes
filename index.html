@@ -1,87 +1,89 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Laksoy Packaging Prototypes</title>
-
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: #f5f1e8;
-            color: #352719;
-            margin: 0;
-            padding: 40px 20px;
-        }
-
-        .container {
-            max-width: 750px;
-            margin: auto;
-            background: white;
-            padding: 30px;
-            border-radius: 12px;
-        }
-
-        h1 {
-            text-align: center;
-        }
-
-        p {
-            text-align: center;
-            line-height: 1.6;
-        }
-
-        .prototype {
-            display: block;
-            background: #365b36;
-            color: white;
-            text-decoration: none;
-            padding: 16px;
-            margin: 12px 0;
-            border-radius: 8px;
-            text-align: center;
-        }
-
-        .prototype:hover {
-            background: #263f26;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#173c2d">
+  <meta name="description" content="PROJECT L.A.K.A.S. — Explore the five Laksoy de Nipa packaging designs.">
+  <title>PROJECT L.A.K.A.S. | Explore the Five Laksoy Packaging Designs</title>
+  <style>
+    :root{--forest:#173c2d;--leaf:#315b3f;--moss:#75865a;--cream:#f5f0e4;--paper:#fffdf7;--ink:#302b20;--gold:#b99a5b;--muted:#746d5e}
+    *{box-sizing:border-box} body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+    .hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 0%,#315b3f 0%,var(--forest) 68%);color:var(--cream);padding:54px 20px 64px;text-align:center}
+    .hero:before,.hero:after{content:"";position:absolute;width:240px;height:240px;opacity:.13;background:repeating-linear-gradient(135deg,transparent 0 13px,var(--gold) 14px 16px);border-radius:50%;transform:rotate(25deg)}
+    .hero:before{left:-120px;top:25px}.hero:after{right:-120px;bottom:-80px}
+    .brandmark{width:118px;height:118px;margin:0 auto 18px;display:block}
+    .eyebrow{font:600 .72rem/1.5 Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:#d9c99f}
+    h1{font-size:clamp(2rem,6vw,4rem);letter-spacing:.08em;margin:10px 0 8px;font-weight:500}
+    .tagline{font-size:clamp(1rem,2.5vw,1.3rem);font-style:italic;color:#e7dcc4;margin:0}
+    .intro{max-width:680px;margin:20px auto 0;color:#eee6d5;font: .98rem/1.7 Arial,sans-serif}
+    main{max-width:1040px;margin:-28px auto 0;padding:0 20px 64px;position:relative}
+    .panel{background:var(--paper);border:1px solid #e4dac4;border-radius:18px;padding:clamp(22px,4vw,42px);box-shadow:0 16px 40px #302b2012}
+    .section-head{text-align:center;margin-bottom:28px}.section-head h2{color:var(--forest);font-size:1.8rem;font-weight:500;margin:0 0 8px}
+    .section-head p{font: .9rem/1.6 Arial,sans-serif;color:var(--muted);margin:0}
+    .design-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+    .design{display:flex;flex-direction:column;min-height:150px;padding:20px;text-decoration:none;color:var(--ink);border:1px solid #e4dac4;border-radius:13px;background:linear-gradient(145deg,#fffefa,#f7f2e7);transition:transform .2s,border-color .2s,box-shadow .2s}
+    .design:hover,.design:focus-visible{transform:translateY(-3px);border-color:var(--gold);box-shadow:0 9px 22px #302b2012;outline:none}
+    .code{font:700 .72rem Arial,sans-serif;letter-spacing:.16em;color:var(--moss)}
+    .design strong{font-size:1.16rem;font-weight:500;color:var(--forest);margin:10px 0 6px}
+    .design span:last-child{font: .84rem/1.5 Arial,sans-serif;color:var(--muted)}
+    .nav-row{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:28px;padding-top:24px;border-top:1px solid #e9e0cf}
+    label{font: .82rem Arial,sans-serif;color:var(--muted)}
+    select{max-width:100%;padding:12px 38px 12px 14px;border:1px solid #cfc3aa;border-radius:9px;background:#fffefa;color:var(--forest);font: .9rem Arial,sans-serif}
+    .footer{text-align:center;padding:0 20px 28px;color:var(--muted);font: .76rem/1.6 Arial,sans-serif}
+    @media(max-width:520px){.hero{padding-top:40px}.design-grid{grid-template-columns:1fr}.panel{border-radius:14px}}
+  </style>
 </head>
-
 <body>
+  <header class="hero">
+    <svg class="brandmark" viewBox="0 0 120 120" role="img" aria-label="PROJECT L.A.K.A.S. nipa leaf emblem">
+      <circle cx="60" cy="60" r="53" fill="none" stroke="#c6ad75" stroke-width="2"/>
+      <circle cx="60" cy="60" r="46" fill="none" stroke="#c6ad75" stroke-width="1" stroke-dasharray="3 4"/>
+      <path d="M60 89 C58 65 61 42 60 24" fill="none" stroke="#d8c69a" stroke-width="2.4" stroke-linecap="round"/>
+      <g fill="#d8c69a">
+        <path d="M59 39 Q37 19 26 29 Q39 44 59 43Z"/><path d="M61 49 Q84 25 96 35 Q82 53 61 54Z"/>
+        <path d="M59 59 Q35 43 25 55 Q39 68 59 63Z"/><path d="M61 68 Q84 49 95 61 Q81 75 61 73Z"/>
+        <path d="M59 78 Q43 67 34 77 Q45 87 59 82Z"/>
+      </g>
+      <path d="M46 93 Q60 101 74 93" fill="none" stroke="#c6ad75" stroke-width="2"/>
+    </svg>
+    <div class="eyebrow">An Eco-Cultural Branding &amp; Packaging Project</div>
+    <h1>PROJECT L.A.K.A.S.</h1>
+    <p class="tagline">Laksoy: Heritage, Reimagined</p>
+    <p class="intro">Explore the five Laksoy de Nipa packaging designs and discover how Filipino heritage, nipa-inspired forms, and contemporary design come together.</p>
+  </header>
 
-<div class="container">
-
-    <h1>Laksoy de Nipa</h1>
-
-    <p>
-        Explore the five packaging prototypes
-        developed for our Laksoy research project.
-    </p>
-
-    <h2>Packaging Prototypes</h2>
-
-    <a class="prototype" href="prototype-a-v1-sleek-laksoy.html">
-        Prototype A – V1 Sleek Laksoy
-    </a>
-
-    <a class="prototype" href="prototype-a-v2-nipa-heritage.html">
-        Prototype A – V2 Nipa Heritage
-    </a>
-
-    <a class="prototype" href="prototype-b-v1-classic-laksoy.html">
-        Prototype B – V1 Classic Laksoy
-    </a>
-
-    <a class="prototype" href="prototype-b-v2-habi-ng-nipa.html">
-        Prototype B – V2 Habi ng Nipa
-    </a>
-
-    <a class="prototype" href="prototype-c-laksoy-x-sake.html">
-        Prototype C – Laksoy x Sake
-    </a>
-
-</div>
-
+  <main>
+    <section class="panel" aria-labelledby="design-heading">
+      <div class="section-head">
+        <h2 id="design-heading">Explore the Five Designs</h2>
+        <p>Choose a design to open its original interactive presentation.</p>
+      </div>
+      <div class="design-grid">
+        <a class="design" href="prototype-a-v1-sleek-laksoy.html"><span class="code">S1 · DESIGN 01</span><strong>Sleek Laksoy</strong><span>Prototype A · Version 1</span></a>
+        <a class="design" href="prototype-b-v1-classic-laksoy.html"><span class="code">S2 · DESIGN 02</span><strong>Classic Laksoy</strong><span>Prototype B · Version 1</span></a>
+        <a class="design" href="prototype-c-laksoy-x-sake.html"><span class="code">S3 · DESIGN 03</span><strong>Laksoy × Sake</strong><span>Prototype C</span></a>
+        <a class="design" href="prototype-a-v2-nipa-heritage.html"><span class="code">S4 · DESIGN 04</span><strong>Nipa Heritage</strong><span>Prototype A · Version 2</span></a>
+        <a class="design" href="prototype-b-v2-habi-ng-nipa.html"><span class="code">S5 · DESIGN 05</span><strong>Habi ng Nipa</strong><span>Prototype B · Version 2</span></a>
+      </div>
+      <div class="nav-row">
+        <label for="design-select">Quick navigation / Mabilisang pagpili</label>
+        <select id="design-select" aria-label="Select a packaging design">
+          <option value="">Select a design / Pumili ng disenyo…</option>
+          <option value="prototype-a-v1-sleek-laksoy.html">S1 — Sleek Laksoy</option>
+          <option value="prototype-b-v1-classic-laksoy.html">S2 — Classic Laksoy</option>
+          <option value="prototype-c-laksoy-x-sake.html">S3 — Laksoy × Sake</option>
+          <option value="prototype-a-v2-nipa-heritage.html">S4 — Nipa Heritage</option>
+          <option value="prototype-b-v2-habi-ng-nipa.html">S5 — Habi ng Nipa</option>
+        </select>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">PROJECT L.A.K.A.S. · Laksoy de Nipa Packaging Designs<br>Isang proyektong pangdisenyo na nagbibigay-pugay sa pamana at inspirasyon ng nipa.</footer>
+  <script>
+    document.getElementById('design-select').addEventListener('change', function () {
+      if (this.value) window.location.href = this.value;
+    });
+  </script>
 </body>
 </html>
