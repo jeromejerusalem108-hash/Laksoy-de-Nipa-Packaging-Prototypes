@@ -12,7 +12,7 @@
     .hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 0%,#315b3f 0%,var(--forest) 68%);color:var(--cream);padding:54px 20px 64px;text-align:center}
     .hero:before,.hero:after{content:"";position:absolute;width:240px;height:240px;opacity:.13;background:repeating-linear-gradient(135deg,transparent 0 13px,var(--gold) 14px 16px);border-radius:50%;transform:rotate(25deg)}
     .hero:before{left:-120px;top:25px}.hero:after{right:-120px;bottom:-80px}
-    .brandmark{width:118px;height:118px;margin:0 auto 18px;display:block}
+    .brandmark{width:clamp(190px,32vw,270px);height:auto;aspect-ratio:1;object-fit:contain;margin:0 auto 18px;display:block;border-radius:50%;box-shadow:0 8px 28px #0004}
     .eyebrow{font:600 .72rem/1.5 Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:#d9c99f}
     h1{font-size:clamp(2rem,6vw,4rem);letter-spacing:.08em;margin:10px 0 8px;font-weight:500}
     .tagline{font-size:clamp(1rem,2.5vw,1.3rem);font-style:italic;color:#e7dcc4;margin:0}
@@ -36,17 +36,7 @@
 </head>
 <body>
   <header class="hero">
-    <svg class="brandmark" viewBox="0 0 120 120" role="img" aria-label="PROJECT L.A.K.A.S. nipa leaf emblem">
-      <circle cx="60" cy="60" r="53" fill="none" stroke="#c6ad75" stroke-width="2"/>
-      <circle cx="60" cy="60" r="46" fill="none" stroke="#c6ad75" stroke-width="1" stroke-dasharray="3 4"/>
-      <path d="M60 89 C58 65 61 42 60 24" fill="none" stroke="#d8c69a" stroke-width="2.4" stroke-linecap="round"/>
-      <g fill="#d8c69a">
-        <path d="M59 39 Q37 19 26 29 Q39 44 59 43Z"/><path d="M61 49 Q84 25 96 35 Q82 53 61 54Z"/>
-        <path d="M59 59 Q35 43 25 55 Q39 68 59 63Z"/><path d="M61 68 Q84 49 95 61 Q81 75 61 73Z"/>
-        <path d="M59 78 Q43 67 34 77 Q45 87 59 82Z"/>
-      </g>
-      <path d="M46 93 Q60 101 74 93" fill="none" stroke="#c6ad75" stroke-width="2"/>
-    </svg>
+    <img class="brandmark" src="assets/project-lakas-emblem.webp" alt="PROJECT L.A.K.A.S. emblem">
     <div class="eyebrow">An Eco-Cultural Branding &amp; Packaging Project</div>
     <h1>PROJECT L.A.K.A.S.</h1>
     <p class="tagline">Laksoy: Heritage, Reimagined</p>
