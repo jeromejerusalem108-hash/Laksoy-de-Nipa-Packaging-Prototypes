@@ -1,0 +1,15 @@
+/* PROJECT L.A.K.A.S. shared quick navigation */
+#lakas-quicknav{position:fixed;z-index:2147483000;right:max(14px,env(safe-area-inset-right,0px));top:50%;transform:translateY(-50%);font-family:Arial,Helvetica,sans-serif;color:#f5f0e4}
+#lakas-quicknav *{box-sizing:border-box}
+#lakas-quicknav .lakas-nav-toggle{width:48px;height:48px;border:1px solid rgba(217,201,159,.72);border-radius:50%;background:linear-gradient(145deg,#315b3f,#173c2d);color:#f5f0e4;box-shadow:0 5px 18px #0004, inset 0 0 0 3px rgba(255,255,255,.06);display:grid;place-items:center;cursor:pointer;font-size:20px;transition:transform .2s,box-shadow .2s}
+#lakas-quicknav .lakas-nav-toggle:hover{transform:scale(1.06);box-shadow:0 7px 22px #0005}
+#lakas-quicknav .lakas-nav-toggle:focus-visible,#lakas-quicknav a:focus-visible{outline:2px solid #d9c99f;outline-offset:3px}
+#lakas-quicknav .lakas-nav-panel{position:absolute;right:58px;top:50%;transform:translateY(-50%) translateX(8px);width:min(260px,calc(100vw - 88px));padding:14px;background:rgba(23,60,45,.97);border:1px solid rgba(185,154,91,.72);border-radius:15px;box-shadow:0 12px 34px #0005;backdrop-filter:blur(12px);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .18s,transform .18s,visibility .18s}
+#lakas-quicknav.is-open .lakas-nav-panel{opacity:1;visibility:visible;pointer-events:auto;transform:translateY(-50%) translateX(0)}
+#lakas-quicknav .lakas-nav-heading{font:600 10px/1.4 Arial,sans-serif;letter-spacing:.19em;text-transform:uppercase;color:#d9c99f;margin:1px 4px 10px}
+#lakas-quicknav .lakas-nav-links{display:grid;gap:6px}
+#lakas-quicknav .lakas-nav-links a{display:block;padding:10px 11px;border:1px solid rgba(217,201,159,.2);border-radius:9px;color:#f5f0e4;text-decoration:none;background:rgba(255,253,247,.06);font:500 12px/1.35 Arial,sans-serif;transition:background .18s,border-color .18s}
+#lakas-quicknav .lakas-nav-links a:hover,#lakas-quicknav .lakas-nav-links a[aria-current=page]{background:rgba(185,154,91,.2);border-color:#b99a5b}
+#lakas-quicknav .lakas-nav-links small{display:block;color:#d9c99f;font-size:10px;margin-top:3px}
+@media(max-width:520px){#lakas-quicknav{right:max(10px,env(safe-area-inset-right,0px))}#lakas-quicknav .lakas-nav-toggle{width:44px;height:44px}#lakas-quicknav .lakas-nav-panel{right:52px;width:min(245px,calc(100vw - 76px));padding:11px}}
+@media(prefers-reduced-motion:reduce){#lakas-quicknav *{transition:none!important}}
