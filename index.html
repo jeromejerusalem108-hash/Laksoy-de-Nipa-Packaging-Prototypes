@@ -27,9 +27,6 @@
     .code{font:700 .72rem Arial,sans-serif;letter-spacing:.16em;color:var(--moss)}
     .design strong{font-size:1.16rem;font-weight:500;color:var(--forest);margin:10px 0 6px}
     .design span:last-child{font: .84rem/1.5 Arial,sans-serif;color:var(--muted)}
-    .nav-row{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:28px;padding-top:24px;border-top:1px solid #e9e0cf}
-    label{font: .82rem Arial,sans-serif;color:var(--muted)}
-    select{max-width:100%;padding:12px 38px 12px 14px;border:1px solid #cfc3aa;border-radius:9px;background:#fffefa;color:var(--forest);font: .9rem Arial,sans-serif}
     .footer{text-align:center;padding:0 20px 28px;color:var(--muted);font: .76rem/1.6 Arial,sans-serif}
     @media(max-width:520px){.hero{padding-top:40px}.design-grid{grid-template-columns:1fr}.panel{border-radius:14px}}
   </style>
@@ -56,24 +53,8 @@
         <a class="design" href="prototype-a-v2-nipa-heritage.html"><span class="code">S4 · DESIGN 04</span><strong>Nipa Heritage</strong><span>Prototype A · Version 2</span></a>
         <a class="design" href="prototype-b-v2-habi-ng-nipa.html"><span class="code">S5 · DESIGN 05</span><strong>Habi ng Nipa</strong><span>Prototype B · Version 2</span></a>
       </div>
-      <div class="nav-row">
-        <label for="design-select">Quick navigation / Mabilisang pagpili</label>
-        <select id="design-select" aria-label="Select a packaging design">
-          <option value="">Select a design / Pumili ng disenyo…</option>
-          <option value="prototype-a-v1-sleek-laksoy.html">S1 — Sleek Laksoy</option>
-          <option value="prototype-b-v1-classic-laksoy.html">S2 — Classic Laksoy</option>
-          <option value="prototype-c-laksoy-x-sake.html">S3 — Laksoy × Sake</option>
-          <option value="prototype-a-v2-nipa-heritage.html">S4 — Nipa Heritage</option>
-          <option value="prototype-b-v2-habi-ng-nipa.html">S5 — Habi ng Nipa</option>
-        </select>
-      </div>
     </section>
   </main>
   <footer class="footer">PROJECT L.A.K.A.S. · Laksoy de Nipa Packaging Designs<br>Isang proyektong pangdisenyo na nagbibigay-pugay sa pamana at inspirasyon ng nipa.</footer>
-  <script>
-    document.getElementById('design-select').addEventListener('change', function () {
-      if (this.value) window.location.href = this.value;
-    });
-  </script>
 </body>
 </html>
