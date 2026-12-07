@@ -1,4 +1,21 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><!--
+PROJECT L.A.K.A.S. QUICK NAVIGATION — REUSABLE CONNECTION TEMPLATE
+
+Copy these two tags into each prototype HTML file:
+<link rel="stylesheet" href="./quick-navigation.css">
+<script src="./quick-navigation.js" defer></script>
+
+Placement:
+- Put the stylesheet link inside <head>.
+- Put the deferred script immediately before </body>.
+- Keep quick-navigation.css and quick-navigation.js in the same directory
+  as the prototype HTML file.
+
+The shared JavaScript creates the floating navigation button and its menu.
+No separate navigation-button markup or inline initialization code is needed.
+-->
+<link rel="stylesheet" href="./quick-navigation.css">
+</head><body>
 <title>Prototype A Sleek Laksoy</title>
 <style>
 :root{--bg1:#ffffff;--bg2:#ece8e0;--ink:#1f1d1a;--pill:#2a2723;--pillt:#fbf7ee;--gold:#c8962e;--red:#e0262a;--blue:#2f6fe0;--dock:rgba(255,255,255,.94);--line:#d9d4c8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -522,6 +539,6 @@ go(1);
 size();setMode('view');frame();
 </script>
 
-<link rel="stylesheet" href="quick-navigation.css">
-<script src="quick-navigation.js" defer></script>
+<!-- Shared quick-navigation behavior; keep this deferred script before </body>. -->
+<script src="./quick-navigation.js" defer></script>
 </body></html>
